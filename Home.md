@@ -1,6 +1,6 @@
 Welcome to the Skill-of-Living wiki!
 
-1. Build and fill out pages 1-7
+1. Build and fill out pages 1-7, with "possible inclusions" sections at the bottom of each page
 2. Recs / Now pre-26th
 
 Simpler, more concise - both in language, and in structure.
