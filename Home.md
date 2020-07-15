@@ -1,7 +1,7 @@
 Welcome to the Skill-of-Living wiki!
 
 1. Build out pages 1-7, with "possible inclusions" sections at the bottom of each page - :)
-2. Transfer outline 3 notes to sections at bottom of each page, and structure the core ideas (and their key points, where relevant)
+2. Transfer outline 3 notes (and evernotes) to sections at bottom of each page, and structure the core ideas (and their key points, where relevant)
 3. Write each core idea as a 1-3 page essay (like Derek's). Have a couple goes at each where appropriate. Get feedback.
 4. Turn into a PDF / ebook too - 1-7 are sections, points are 1-3 page essays like Derek’s
 5. Recs (split headings into separate pages) / Now pre-26th
